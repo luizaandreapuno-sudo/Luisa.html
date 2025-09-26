@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Five-Tag Page</title>
+</head>
+<body>
+    <p>This page uses only 5 core HTML tags.</p>
+</body>
+</html>
